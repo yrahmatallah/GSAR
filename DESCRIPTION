@@ -12,6 +12,7 @@ Authors@R: c(
 Depends: R (>= 4.6.0), igraph (>= 0.7.1)
 Imports: stats, graphics
 Suggests: MASS, GSVAdata, ALL, tweeDEseqCountData, GSEABase, annotate, org.Hs.eg.db, Biobase, genefilter, hgu95av2.db, edgeR, BiocStyle
-biocViews: Software, StatisticalMethod, GeneExpression, DifferentialExpression
-Description: Gene set analysis using specific alternative hypotheses. Tests for differential expression, scale and net correlation structure.
+biocViews: Software, StatisticalMethod, GeneExpression, DifferentialExpression, RNASeq, Pathways
+Description: Gene set analysis using specific alternative hypotheses. Non-parametric statistical methods testing for differential sample distribution, differential sample mean, differential sample variance, or differential net correlation structure between two groups.
+URL: https://github.com/yrahmatallah/GSAR
 License: GPL (>=2)
